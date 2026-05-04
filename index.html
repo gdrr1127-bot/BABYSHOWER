@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baby Shower 💖</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Playfair+Display&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- 💌 INTRO SOBRE PRO -->
+<div id="intro">
+    <div class="sobre">
+        <div class="tapa"></div>
+        <div class="base"></div>
+
+        <div class="carta">
+            <h1>Baby Shower 💖</h1>
+            <p>Toca para abrir</p>
+        </div>
+    </div>
+</div>
+<!-- 🎀 PORTADA -->
+<section class="portada">
+    <div class="overlay">
+        <h1 class="glow">¡Estamos esperando un angelito! 👶</h1>
+        <h2>Bienvenido 💕</h2>
+<button onclick="scrollToMensaje()">Ver invitación</button>    </div>
+</section>
+
+<!-- 💌 MENSAJE -->
+<section class="mensaje">
+    <div class="mensaje-box">
+        <h2>Con mucha ilusión 💕</h2>
+        <p>
+            Te invitamos a celebrar la dulce espera de <span class="nombre-bebe">Lucía Aurora</span> 👶
+        </p>
+
+        <p class="detalle">
+            Un momento lleno de amor, alegría y nuevos comienzos que queremos compartir contigo 💖
+        </p>
+    </div>
+</section>
+
+<!-- 📅 DATOS -->
+<section class="datos" id="info">
+
+  <div class="card evento">
+    <div class="icono">📅</div>
+    <h3>Fecha</h3>
+    <p class="dato">23 de mayo</p>
+  </div>
+
+  <div class="card evento">
+    <div class="icono">⏰</div>
+    <h3>Hora</h3>
+    <p class="dato">4:00 PM</p>
+  </div>
+
+  <div class="card evento ubicacion">
+    <div class="icono">📍</div>
+    <h3>Ubicación</h3>
+
+    <p class="direccion">
+        A Espaldas De Coto 4<br>
+        Paseos de San Agustin<br>
+        Guadalupe, Zacatecas
+    </p>
+
+<button class="btn-maps" onclick="abrirMaps()">
+    Abrir en Maps
+</button></div> 
+
+</section>
+
+</section>
+
+<section class="contador">
+    <h2 class="titulo-contador">Faltan:</h2>
+
+    <div class="countdown-container">
+        <div class="time-card">
+            <span id="days">0</span>
+            <p>Días</p>
+        </div>
+
+        <div class="time-card">
+            <span id="hours">0</span>
+            <p>Horas</p>
+        </div>
+
+        <div class="time-card">
+            <span id="minutes">0</span>
+            <p>Min</p>
+        </div>
+
+        <div class="time-card">
+            <span id="seconds">0</span>
+            <p>Seg</p>
+        </div>
+    </div>
+</section>
+<!-- ✅ CONFIRMAR ASISTENCIA -->
+<section class="confirmacion">
+    <div class="confirm-box">
+        <h2>¿Nos acompañas? 💕</h2>
+        <p>Confirma tu asistencia para preparar todo con mucho amor ✨</p>
+
+        <a href="https://wa.me/5214945132737?text=Hola,%20confirmo%20mi%20asistencia%20al%20Baby%20Shower%20de%20Lucía%20Aurora%20💖"
+           target="_blank"
+           class="btn-confirmar">
+           Confirmar asistencia 💌
+        </a>
+    </div>
+</section>
+<!-- 💖 CIERRE -->
+<section class="cierre">
+    <div class="cierre-box">
+        <h2>¡Te esperamos! 💕</h2>
+        <p>Será un día muy especial lleno de amor y alegría ✨</p>
+    </div>
+</section>
+
+<script src="js/script.js"></script>
+
+<audio id="musica" loop>
+    <source src="audio/musica.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
